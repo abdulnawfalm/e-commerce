@@ -1,6 +1,7 @@
 import Categories from "./components/Categories";
 import Header from "./components/Header";
 import Hero from "./components/Hero";
+import PromoCards from "./components/PromoCards";
 
 function App() {
   return (
@@ -8,6 +9,7 @@ function App() {
       <Header />
       <Hero />
       <Categories />
+      <PromoCards />
     </div>
   );
 }
